@@ -12,3 +12,9 @@ For the iterative, I focused on fixing the issues that occurred on the previous 
 3- Did you encounter any issues during your playtest?
 4-Any recommendation apart from what I previously asked? 
 5-What would you like to see in the final version of the game?
+
+## After Playtesting: 
+
+The suggested improvements I got the most from players were to change the capsule into an actual character, make longer parkour, add enemies and obstacles, lower the music volume, improve the background, add lava underneath the platforms and a score that tells how many times the player has tried to get through the game. 
+
+Apart from the volume, everything worked as intended on my iterative, which is excellent! I got a lot of suggestions from the playtesters on improving the current version of the game, and I think to focus on those suggestions for the game's final version. 
